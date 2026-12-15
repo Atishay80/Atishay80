@@ -18,23 +18,42 @@ I enjoy working on both frontend and backend technologies, exploring new tools, 
 ### 🎨 Frontend
 
 \<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
+&#x20; \<img src="[https://cdn.simpleicons.org/html5/E34F26](https://cdn.simpleicons.org/html5/E34F26)" width="45" height="45" alt="HTML5" />
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/css3/1572B6](https://cdn.simpleicons.org/css3/1572B6)" width="45" height="45" alt="CSS3" />
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/javascript/F7DF1E](https://cdn.simpleicons.org/javascript/F7DF1E)" width="45" height="45" alt="JavaScript" />
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/react/61DAFB](https://cdn.simpleicons.org/react/61DAFB)" width="45" height="45" alt="React" />
 \</p>
 
 ### ⚙️ Backend
 
-\<p align="left">   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://cdn.simpleicons.org/openjdk/ED8B00](https://cdn.simpleicons.org/openjdk/ED8B00)" width="45" height="45" alt="Java" />
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/springboot/6DB33F](https://cdn.simpleicons.org/springboot/6DB33F)" width="45" height="45" alt="Spring Boot" />
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/nodedotjs/339933](https://cdn.simpleicons.org/nodedotjs/339933)" width="45" height="45" alt="Node.js" />
+\</p>
 
 ### 🗄️ Databases
 
-\<p align="left">   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://cdn.simpleicons.org/mysql/4479A1](https://cdn.simpleicons.org/mysql/4479A1)" width="45" height="45" alt="MySQL" />
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/mongodb/47A248](https://cdn.simpleicons.org/mongodb/47A248)" width="45" height="45" alt="MongoDB" />
+\</p>
 
 ### 🔧 Tools
 
-\<p align="left">   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://cdn.simpleicons.org/git/F05032](https://cdn.simpleicons.org/git/F05032)" width="45" height="45" alt="Git" />
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/github/181717](https://cdn.simpleicons.org/github/181717)" width="45" height="45" alt="GitHub" />
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://cdn.simpleicons.org/visualstudiocode/007ACC](https://cdn.simpleicons.org/visualstudiocode/007ACC)" width="45" height="45" alt="VS Code" />
+\</p>
 
 ---
 
@@ -60,9 +79,7 @@ A full-stack application designed to manage books efficiently.
 
 ## 📊 GitHub Statistics
 
-
-
-
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Atishay80&show_icons=true&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api?username=Atishay80\&show_icons=true\&hide_border=true\&theme=default)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Atishay80&layout=compact&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=Atishay80\&layout=compact\&hide_border=true\&theme=default)" height="165" /> \</p>
 
 ---
 
